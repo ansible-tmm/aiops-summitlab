@@ -13,7 +13,7 @@
       action:
         run_workflow_template:
           organization: "Default"
-          name: "{{ workflow_template_name | default('AI Insights and Lightspeed prompt generation') }}"
+          name: "{{ workflow_template_name | default('AI Insights and Prompt Generation') }}"
 
     - name: show event messages
       condition: event.body.message is defined
